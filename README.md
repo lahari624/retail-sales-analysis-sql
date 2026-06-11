@@ -8,20 +8,30 @@ As a Computer Science student specializing in Data Science, I created this proje
 
 # Objectives
 • Create and manage a retail sales database.
+
 • Clean and validate sales data.
+
 • Perform exploratory data analysis.
+
 • Answer business-related questions using SQL.
+
 • Generate meaningful insights from sales transactions.
 
 # Technologies Used
 • PostgreSQL
+
 • SQL
+
 • pgAdmin
 
  # Database Structure
+ 
 Database Name
+
 sql_project_1
+
 Table Name
+
 retail_sales
 
 # Attributes
@@ -44,9 +54,13 @@ retail_sales
 The following steps were performed:
 
 • Checked total records.
+
 • Identified unique customers.
+
 • Verified product categories.
+
 • Detected missing values.
+
 • Removed records containing null values.
 
 # Exploratory Data Analysis
@@ -54,9 +68,13 @@ The following steps were performed:
 Some basic analysis performed on the dataset:
 
 • Total number of transactions.
+
 • Number of unique customers.
+
 • Product category distribution.
+
 • Customer demographics.
+
 • Sales trends over time.
 
 # Business Questions Solved
@@ -69,7 +87,9 @@ Retrieved all sales made on 05-Nov-2022.
 Found transactions where:
 
 • Category = Clothing
+
 • Quantity > 4
+
 • Month = November 2022
 
 3. Category-wise sales
@@ -77,6 +97,7 @@ Found transactions where:
 Calculated:
 
 • Total sales
+
 • Total orders
 
 for each product category.
@@ -94,6 +115,7 @@ Identified transactions where sales exceeded ₹1000.
 Analyzed transactions by:
 
 • Gender
+
 • Product category
 
 7. Best-selling month
@@ -123,9 +145,13 @@ and counted total orders in each shift.
 
 # Key Insights
 • Clothing and Beauty categories generated significant sales.
+
 • Some customers made high-value purchases above ₹1000.
+
 • Customer purchasing behavior varied across different times of the day.
+
 • Certain months showed stronger sales performance than others.
+
 • A small group of customers contributed a large portion of total revenue.
 
 # How to Run This Project
@@ -148,12 +174,19 @@ Execute the analysis queries to generate insights.
 
 # Skills Demonstrated
 • Database Design
+
 • SQL Query Writing
+
 • Data Cleaning
+
 • Aggregate Functions
+
 • Group By & Having
+
 • Window Functions
+
 • Common Table Expressions (CTEs)
+
 • Business Data Analysis
 
 # Learning Outcome
@@ -161,7 +194,11 @@ Execute the analysis queries to generate insights.
 Through this project, I improved my understanding of:
 
 • SQL fundamentals
+
 • Data cleaning techniques
+
 • Business-focused data analysis
+
 • Query optimization concepts
+
 • Real-world retail data analysis
